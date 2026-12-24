@@ -1,171 +1,336 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Starbucks Rewards</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starbucks Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
     <header class="header">
-        <section class="topbar">
+      <section class="topbar">
         <div class="header__left-column">
-            <div class="header__logo">
-                <img src="/images/starbucks-logo.png" alt="green starbucks logo" class="header__logo__image">
-                <p class="header__logo__text">TM</p>
-            </div>
-            <nav class="nav">
-                <a href="#menu" class="nav__link">MENU</a>
-                <a href="" class="nav__link">REWARDS</a>
-                <a href="#gift-cards" class="nav__link">GIFT CARDS</a>
-            </nav>
-            <div class="nav-selection-rectangle"></div>
+          <div class="header__logo">
+            <img
+              src="/images/starbucks-logo.png"
+              alt="green starbucks logo"
+              class="header__logo__image"
+            />
+            <p class="header__logo__text">TM</p>
+          </div>
+          <nav class="nav">
+            <a href="#menu" class="nav__link">MENU</a>
+            <a href="" class="nav__link">REWARDS</a>
+            <a href="#gift-cards" class="nav__link">GIFT CARDS</a>
+          </nav>
+          <div class="nav-selection-rectangle"></div>
         </div>
         <div class="header__right-column">
-            <div class="header__find-store-button__wrapper">
-                <p class="header__find-store-button__location-symbol fas fa-location-dot"></p>
-                <a href="#find-store" class="header__find-store-button__text">Find a store</a>
-            </div>
-            <div class="header__other-buttons__wrapper">
-                <a href="#sign-in" class="header__sign-in-button">Sign in</a>
-                <a href="#join-now" class="header__join-now-button">Join now</a>
-            </div>
+          <div class="header__find-store-button__wrapper">
+            <p
+              class="header__find-store-button__location-symbol fas fa-location-dot"
+            ></p>
+            <a href="#find-store" class="header__find-store-button__text"
+              >Find a store</a
+            >
+          </div>
+          <div class="header__other-buttons__wrapper">
+            <a href="#sign-in" class="header__sign-in-button">Sign in</a>
+            <a href="#join-now" class="header__join-now-button">Join now</a>
+          </div>
         </div>
-        </section>
-        <div class="rewards-banner__wrapper">
-            <div class="rewards-banner__text__wrapper">
-                <p class="rewards-banner__text">STARBUCKS</p>
-                <p class="rewards-banner__text registered-trademark-symbol">®</p>
-                <p class="rewards-banner__text">REWARDS</p>
-            </div>
+      </section>
+      <div class="rewards-banner__wrapper">
+        <div class="rewards-banner__text__wrapper">
+          <p class="rewards-banner__text">STARBUCKS</p>
+          <p class="rewards-banner__text registered-trademark-symbol">®</p>
+          <p class="rewards-banner__text">REWARDS</p>
         </div>
-        <div class="hero-section">
-            <div class="hero-section__nav-wrapper">
-                <div class="hero-section__text-wrapper">
-                    <p class="hero-section__title">FREE COFFEE</p>
-                    <p class="hero-section__title">IS A TAP AWAY</p>
-                    <p class="hero-section__subtitle">Join now to start earning Rewards.</p>
-                </div>
-                <a href="#rewards-signup" class="hero-section__join-rewards-button">Join now</a>
-                <p class="hero-section__app-join-method-text">Or <a href="#starbucks-app-rewards-page" class="hero-section__app-join-method-link">join in the app</a> for the best experience</p>
-            </div>
-            <img src="/images/Gemini_Generated_Image_rta8m7rta8m7rta8.png" alt="starbucks rewards star" class="hero-section__image">
+      </div>
+      <div class="hero-section">
+        <div class="hero-section__nav-wrapper">
+          <div class="hero-section__text-wrapper">
+            <p class="hero-section__title">FREE COFFEE</p>
+            <p class="hero-section__title">IS A TAP AWAY</p>
+            <p class="hero-section__subtitle">
+              Join now to start earning Rewards.
+            </p>
+          </div>
+          <a href="#rewards-signup" class="hero-section__join-rewards-button"
+            >Join now</a
+          >
+          <p class="hero-section__app-join-method-text">
+            Or
+            <a
+              href="#starbucks-app-rewards-page"
+              class="hero-section__app-join-method-link"
+              >join in the app</a
+            >
+            for the best experience
+          </p>
         </div>
+        <img
+          src="/images/Gemini_Generated_Image_rta8m7rta8m7rta8.png"
+          alt="starbucks rewards star"
+          class="hero-section__image"
+        />
+      </div>
     </header>
     <main>
-        <section class="reward-steps-section">
+      <section class="reward-steps-section">
         <div class="reward-instructions">
-            <p class="reward-instructions__title">Getting started is easy</p>
-            <p class="reward-instructions__subtitle">Earn Stars and get rewarded in a few easy steps.</p>
+          <p class="reward-instructions__title">Getting started is easy</p>
+          <p class="reward-instructions__subtitle">
+            Earn Stars and get rewarded in a few easy steps.
+          </p>
         </div>
         <div class="reward-steps__wrapper">
-            <div class="reward-step">
-                <img src="images/getting-started-1@2x.jpg" alt="number 1" class="reward-step__image">
-                <p class="reward-step__title">Create an account</p>
-                <p class="reward-step__description">To get started, <a href="#join-rewards-page" class="reward-steps__link">join now</a>. You can also <a href="#app-rewards-join-link" class="reward-steps__link">join in the app</a> to get access to the full range of Starbucks® Rewards benefits. </p>
-            </div>
-            <div class="reward-step">
-                <img src="images/getting-started-2@2x.jpg" alt="number 2" class="reward-step__image">
-                <p class="reward-step__title">Order and pay how you'd like</p>
-                <p class="reward-step__description">Use cash, credit/debit card or save some time and pay right through the app. You'll collect Stars all ways. <a href="#how-to-earn-stars" class="reward-steps__link">Learn how</a></p>
-            </div>
-            <div class="reward-step">
-                <img src="images/getting-started-3@2x.jpg" alt="number 3" class="reward-step__image">
-                <p class="reward-step__title">Earn Stars, get Rewards</p>
-                <p class="reward-step__description">As you earn Stars, you can redeem them for Rewards—like free food, drinks, and more. Start redeeming with as little as 25 Stars!</p>
-            </div>
+          <div class="reward-step">
+            <img
+              src="images/getting-started-1@2x.jpg"
+              alt="number 1"
+              class="reward-step__image"
+            />
+            <p class="reward-step__title">Create an account</p>
+            <p class="reward-step__description">
+              To get started,
+              <a href="#join-rewards-page" class="reward-steps__link"
+                >join now</a
+              >. You can also
+              <a href="#app-rewards-join-link" class="reward-steps__link"
+                >join in the app</a
+              >
+              to get access to the full range of Starbucks® Rewards benefits.
+            </p>
+          </div>
+          <div class="reward-step">
+            <img
+              src="images/getting-started-2@2x.jpg"
+              alt="number 2"
+              class="reward-step__image"
+            />
+            <p class="reward-step__title">Order and pay how you'd like</p>
+            <p class="reward-step__description">
+              Use cash, credit/debit card or save some time and pay right
+              through the app. You'll collect Stars all ways.
+              <a href="#how-to-earn-stars" class="reward-steps__link"
+                >Learn how</a
+              >
+            </p>
+          </div>
+          <div class="reward-step">
+            <img
+              src="images/getting-started-3@2x.jpg"
+              alt="number 3"
+              class="reward-step__image"
+            />
+            <p class="reward-step__title">Earn Stars, get Rewards</p>
+            <p class="reward-step__description">
+              As you earn Stars, you can redeem them for Rewards—like free food,
+              drinks, and more. Start redeeming with as little as 25 Stars!
+            </p>
+          </div>
         </div>
-        </section>
-        <section class="favorites-section">
-            <p class="favorites-section__text">Get your favorites for free</p>
-            <div class="favorite-stars__wrapper">
-                <div class="favorite-star-amount">25 <p class="fa fa-star favorite-star"></p></div>
-                <div class="favorite-star-amount">100 <p class="fa fa-star favorite-star"></p></div>
-                <div class="favorite-star-amount">200 <p class="fa fa-star favorite-star"></p></div>
-                <div class="favorite-star-amount">300 <p class="fa fa-star favorite-star"></p></div>
-                <div class="favorite-star-amount">400 <p class="fa fa-star favorite-star"></p></div>
+      </section>
+      <section class="favorites-section">
+        <p class="favorites-section__text">Get your favorites for free</p>
+        <div class="favorite-stars__wrapper">
+          <div class="favorite-star-amount">
+            25
+            <p class="fa fa-star favorite-star"></p>
+          </div>
+          <div class="favorite-star-amount">
+            100
+            <p class="fa fa-star favorite-star"></p>
+          </div>
+          <div class="favorite-star-amount">
+            200
+            <p class="fa fa-star favorite-star"></p>
+          </div>
+          <div class="favorite-star-amount">
+            300
+            <p class="fa fa-star favorite-star"></p>
+          </div>
+          <div class="favorite-star-amount">
+            400
+            <p class="fa fa-star favorite-star"></p>
+          </div>
+        </div>
+        <div class="favorite-star-selection-rectangle"></div>
+      </section>
+      <section class="customize-drink-section">
+        <img
+          src="images/coffee-image.png"
+          alt="beverage in small glass and beverage in slightly larger glass"
+          class="customize-drink-section__image"
+        />
+        <div class="customize-drink-section__text-wrapper">
+          <p class="customize-drink-section__title">Customize your drink</p>
+          <p class="customize-drink-section__description">
+            Make your drink just right with an extra espresso shot or a dash of
+            your favorite syrup.
+          </p>
+        </div>
+      </section>
+      <section class="endless-extras-offer-section">
+        <p class="endless-extras-offer-section__title">Endless Extras</p>
+        <p class="endless-extras-offer-section__description">
+          Joining Starbucks® Rewards means unlocking access to benefits like
+          quick and easy ordering, tasty Rewards and—yes, free coffee.
+        </p>
+        <div class="endless-extras-offers__wrapper">
+          <div class="endless-extras-offer">
+            <img
+              src="images/1-fun-freebies.jpg"
+              alt="fun freebies sandwich and drink"
+              class="endless-extras-offer__image"
+            />
+            <p class="endless-extras-offer__title">Fun freebies</p>
+            <p class="endless-extras-offer__description">
+              Not only can you earn free food, drinks and more, look forward to
+              a birthday treat on us.
+            </p>
+            <a href="#fun-freebies-pop-up" class="endless-extras-offer__link"
+              >Learn more</a
+            >
+          </div>
+          <div class="endless-extras-offer">
+            <img
+              src="/images/2-order-and-pay-ahead.jpg"
+              alt="smart person's hand holding phone with gold star"
+              class="endless-extras-offer__image"
+            />
+            <p class="endless-extras-offer__title">Order & pay ahead</p>
+            <p class="endless-extras-offer__description">
+              Master the art of ordering ahead with saved favorites and payment
+              methods.
+            </p>
+            <a
+              href="#order-and-pay-ahead-pop-up"
+              class="endless-extras-offer__link"
+              >Learn more</a
+            >
+          </div>
+          <div class="endless-extras-offer">
+            <img
+              src="/images/3-get-to-free-faster.jpg"
+              alt="whipped cream mountain on beverage with tiny person holding their arms up in victory at the top"
+              class="endless-extras-offer__image"
+            />
+            <p class="endless-extras-offer__title">Get to free faster</p>
+            <p class="endless-extras-offer__description">
+              Earn Stars even quicker with Bonus Star challenges, Double Star
+              Days and exciting games.
+            </p>
+            <a
+              href="#get-free-deals-faster-pop-up"
+              class="endless-extras-offer__link"
+              >Learn more</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="star-earning-methods-section">
+        <p class="star-earning-methods-section__title">
+          Cash or card, you earn Stars
+        </p>
+        <p class="star-earning-methods-section__subtitle">
+          No matter how you pay, you can earn Stars with your morning coffee.
+          Those Stars add up to (really delicious) Rewards.
+        </p>
+        <div class="star-earning-methods-section__grid-wrapper">
+          <div class="star-conversion-explanation__wrapper">
+            <div class="star-conversion-explanation__text-1__wrapper">
+              <p class="star-conversion-explanation__text-1-1">1</p>
+              <p class="star-conversion-explanation__text-1-2">★</p>
+              <p class="star-conversion-explanation__text-1-3">per dollar</p>
             </div>
-            <div class="favorite-star-selection-rectangle"></div>
-        </section>
-        <section class="customize-drink-section">
-            <img src="images/coffee-image.png" alt="beverage in small glass and beverage in slightly larger glass" class="customize-drink-section__image">
-            <div class="customize-drink-section__text-wrapper">
-                <p class="customize-drink-section__title">Customize your drink</p>
-                <p class="customize-drink-section__description">Make your drink just right with an extra espresso shot or a dash of your favorite syrup.</p>
+            <p class="star-conversion-explanation__text-2">Pay as you go</p>
+          </div>
+          <div class="register-stars-method-explanation__wrapper">
+            <img
+              src="/images/1A.png"
+              alt="phone with a QR code and credit card"
+              class="register-stars-method-explanation__image"
+            />
+            <div class="register-stars-method-explanation__text-wrapper">
+              <p class="register-stars-method-explanation__title">
+                Scan and pay separately
+              </p>
+              <p class="register-stars-method-explanation__description">
+                Use cash or credit/debit card at the register.
+              </p>
             </div>
-        </section>
-        <section class="endless-extras-offer-section">
-            <p class="endless-extras-offer-section__title">Endless Extras</p>
-            <p class="endless-extras-offer-section__description">Joining Starbucks® Rewards means unlocking access to benefits like quick and easy ordering, tasty Rewards and—yes, free coffee.</p>
-            <div class="endless-extras-offers__wrapper">
-                <div class="endless-extras-offer">
-                    <img src="images/1-fun-freebies.jpg" alt="fun freebies sandwich and drink" class="endless-extras-offer__image">
-                    <p class="endless-extras-offer__title">Fun freebies</p>
-                    <p class="endless-extras-offer__description">Not only can you earn free food, drinks and more, look forward to a birthday treat on us.</p>
-                    <a href="#fun-freebies-pop-up" class="endless-extras-offer__link">Learn more</a>
-                </div>
-                <div class="endless-extras-offer">
-                    <img src="/images/2-order-and-pay-ahead.jpg" alt="smart person's hand holding phone with gold star" class="endless-extras-offer__image">
-                    <p class="endless-extras-offer__title">Order & pay ahead</p>
-                    <p class="endless-extras-offer__description">Master the art of ordering ahead with saved favorites and payment methods.</p>
-                    <a href="#order-and-pay-ahead-pop-up" class="endless-extras-offer__link">Learn more</a>
-                </div>
-                <div class="endless-extras-offer">
-                    <img src="/images/3-get-to-free-faster.jpg" alt="whipped cream mountain on beverage with tiny person holding their arms up in victory at the top" class="endless-extras-offer__image">
-                    <p class="endless-extras-offer__title">Get to free faster</p>
-                    <p class="endless-extras-offer__description">Earn Stars even quicker with Bonus Star challenges, Double Star Days and exciting games.</p>
-                    <a href="#get-free-deals-faster-pop-up" class="endless-extras-offer__link">Learn more</a>
-                </div>
+          </div>
+          <div
+            class="register-stars-method-explanation__wrapper register-stars-method-explanation__wrapper-ender"
+          >
+            <img
+              src="/images/1B.png"
+              alt="phone with a credit card on its screen"
+              class="register-stars-method-explanation__image"
+            />
+            <div class="register-stars-method-explanation__text-wrapper">
+              <p class="register-stars-method-explanation__title">
+                Save payment in the app
+              </p>
+              <p class="register-stars-method-explanation__description">
+                Check-out faster by saving a credit/debit card or PayPal to your
+                account. You’ll be able to order ahead or scan and pay at the
+                register in one step.
+              </p>
             </div>
-        </section>
-        <section class="star-earning-methods-section">
-            <p class="star-earning-methods-section__title">Cash or card, you earn Stars</p>
-            <p class="star-earning-methods-section__subtitle">No matter how you pay, you can earn Stars with your morning coffee. Those Stars add up to (really delicious) Rewards.</p>
-            <div class="star-earning-methods-section__grid-wrapper">
-                <div class="star-conversion-explanation__wrapper">
-                    <div class="star-conversion-explanation__text-1__wrapper">
-                    <p class="star-conversion-explanation__text-1-1">1</p><p class="star-conversion-explanation__text-1-2">★</p><p class="star-conversion-explanation__text-1-3">per dollar</p>
-                    </div>
-                    <p class="star-conversion-explanation__text-2">Pay as you go</p>
-                </div>
-                <div class="register-stars-method-explanation__wrapper">
-                    <img src="/images/1A.png" alt="phone with a QR code and credit card" class="register-stars-method-explanation__image">
-                    <div class="register-stars-method-explanation__text-wrapper">
-                        <p class="register-stars-method-explanation__title">Scan and pay separately</p>
-                        <p class="register-stars-method-explanation__description">Use cash or credit/debit card at the register.</p>
-                    </div>
-                </div>
-                <div class="register-stars-method-explanation__wrapper register-stars-method-explanation__wrapper-ender">
-                    <img src="/images/1B.png" alt="phone with a credit card on its screen" class="register-stars-method-explanation__image">
-                    <div class="register-stars-method-explanation__text-wrapper">
-                        <p class="register-stars-method-explanation__title">Save payment in the app</p>
-                        <p class="register-stars-method-explanation__description">Check-out faster by saving a credit/debit card or PayPal to your account. You’ll be able to order ahead or scan and pay at the register in one step.</p>
-                    </div>
-                </div>
-                <div class="fancy-separation-rectangle"></div>
-                <div class="star-conversion-explanation__wrapper">
-                    <div class="star-conversion-explanation__text-1__wrapper">
-                    <p class="star-conversion-explanation__text-1-1">2</p><p class="star-conversion-explanation__text-1-2">★</p><p class="star-conversion-explanation__text-1-3">per dollar</p>
-                    </div>
-                    <p class="star-conversion-explanation__text-2">Add funds in the app</p>
-                </div>
-                <div class="register-stars-method-explanation__wrapper">
-                    <img src="/images/2A.png" alt="green card with dollar sign and plus symbol" class="register-stars-method-explanation__image">
-                    <div class="register-stars-method-explanation__text-wrapper">
-                        <p class="register-stars-method-explanation__title">Preload</p>
-                        <p class="register-stars-method-explanation__description">To save time and earn Stars twice as fast, add money to your digital Starbucks Card using any payment option. Scan and pay in one step or order ahead in the app.</p>
-                    </div>
-                </div>
-                <div class="register-stars-method-explanation__wrapper register-stars-method-explanation__wrapper-ender">
-                    <img src="/images/2B.png" alt="abstract gift card" class="register-stars-method-explanation__image">
-                    <div class="register-stars-method-explanation__text-wrapper">
-                        <p class="register-stars-method-explanation__title">Register your gift card</p>
-                        <p class="register-stars-method-explanation__description">Then use it to pay through the app. You can even consolidate balances from multiple cards in one place.</p>
-                    </div>
-                </div>
+          </div>
+          <div class="fancy-separation-rectangle"></div>
+          <div class="star-conversion-explanation__wrapper">
+            <div class="star-conversion-explanation__text-1__wrapper">
+              <p class="star-conversion-explanation__text-1-1">2</p>
+              <p class="star-conversion-explanation__text-1-2">★</p>
+              <p class="star-conversion-explanation__text-1-3">per dollar</p>
             </div>
-        </section>
+            <p class="star-conversion-explanation__text-2">
+              Add funds in the app
+            </p>
+          </div>
+          <div class="register-stars-method-explanation__wrapper">
+            <img
+              src="/images/2A.png"
+              alt="green card with dollar sign and plus symbol"
+              class="register-stars-method-explanation__image"
+            />
+            <div class="register-stars-method-explanation__text-wrapper">
+              <p class="register-stars-method-explanation__title">Preload</p>
+              <p class="register-stars-method-explanation__description">
+                To save time and earn Stars twice as fast, add money to your
+                digital Starbucks Card using any payment option. Scan and pay in
+                one step or order ahead in the app.
+              </p>
+            </div>
+          </div>
+          <div
+            class="register-stars-method-explanation__wrapper register-stars-method-explanation__wrapper-ender"
+          >
+            <img
+              src="/images/2B.png"
+              alt="abstract gift card"
+              class="register-stars-method-explanation__image"
+            />
+            <div class="register-stars-method-explanation__text-wrapper">
+              <p class="register-stars-method-explanation__title">
+                Register your gift card
+              </p>
+              <p class="register-stars-method-explanation__description">
+                Then use it to pay through the app. You can even consolidate
+                balances from multiple cards in one place.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
-</body>
+  </body>
 </html>
